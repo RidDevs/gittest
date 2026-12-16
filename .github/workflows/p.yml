@@ -4,7 +4,8 @@ name: Python Linting and Testing
 on:
   push:
     branches:
-      - main
+      - master
+      - branch1
 
   pull_request:
     branches:
