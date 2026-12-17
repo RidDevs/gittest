@@ -1,7 +1,7 @@
 
 
 
-## Experiment 1 --- Git repository, branching and merging
+## 1 --- Git repository, branching and merging
 
 ### Configure Git (one-time setup)
 
@@ -104,7 +104,7 @@ git push
 
 ------------------------------------------------------------------------
 
-## Experiment 2 --- GitHub CLI and VS Code
+## 2 --- GitHub CLI and VS Code
 
 ### Verify tools
 
@@ -166,7 +166,7 @@ Source Control panel to stage, commit and push changes.
 
 ------------------------------------------------------------------------
 
-## Experiment 3 --- GitHub Actions: Python linting and testing
+## 3 --- GitHub Actions: Python linting and testing
 
 ### Create project and virtual environment
 
@@ -230,7 +230,7 @@ gh run view --log
 
 ------------------------------------------------------------------------
 
-## Experiment 4 --- Dockerfile and Flask application
+## 4 --- Dockerfile and Flask application
 
 ### Create project
 
@@ -304,7 +304,7 @@ docker rm -f flask-container
 
 ------------------------------------------------------------------------
 
-## Experiment 5 --- Docker image tagging and versioning
+##  5 --- Docker image tagging and versioning
 
 ### Build versions
 
@@ -350,7 +350,7 @@ identify releases reliably.
 
 ------------------------------------------------------------------------
 
-## Experiment 6 --- Docker Compose: Flask + PostgreSQL
+##  6 --- Docker Compose: Flask + PostgreSQL
 
 ### Create project files
 
@@ -461,7 +461,7 @@ docker compose down -v
 
 ------------------------------------------------------------------------
 
-## Experiment 7 --- GitHub Actions: Build Docker image on Push
+##  7 --- GitHub Actions: Build Docker image on Push
 
 ### Go to project and inspect Git
 
@@ -598,7 +598,7 @@ This requires the web container to be running. If it has exited, inspect
 
 ------------------------------------------------------------------------
 
-## Last-minute command sequence
+## 
 
 ### Git
 
